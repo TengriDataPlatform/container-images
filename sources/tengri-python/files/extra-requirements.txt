@@ -1,3 +1,4 @@
+# cspell:ignore matplotlib pyiceberg tngri
 altair
 matplotlib
 prophet
