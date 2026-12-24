@@ -7,6 +7,8 @@ RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y \
 COPY files/ /files/
 RUN /files/install.sh
 RUN pip install --no-cache-dir --index-url "$PIP_INDEX_URL" python-lsp-server==1.12.2
+# A kernel writes relative files to the working directory.
+WORKDIR /home/python
 
 # Pre-bakes the e2e shared venv at its *runtime* path so shebangs stay
 # self-referential when venv-prewarm copies it into the agent cache volume.

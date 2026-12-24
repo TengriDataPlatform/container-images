@@ -1,0 +1,6 @@
+altair
+matplotlib
+prophet
+pyiceberg
+requests
+tngri
